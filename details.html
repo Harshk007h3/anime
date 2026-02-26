@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Details - Anime Info Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loader" class="loader-container">
+        <div class="spinner"></div>
+    </div>
+
+    <nav class="navbar glass-nav">
+        <div class="nav-content">
+            <h1 class="logo"><a href="index.html" style="text-decoration: none; color: inherit;">Anime Info <span>Hub</span></a></h1>
+            <a href="index.html" class="btn-gradient back-btn">Back to Home</a>
+        </div>
+    </nav>
+
+    <main id="anime-details-container" style="display: none;">
+        <div class="hero-banner" id="detail-banner">
+            <div class="hero-overlay">
+                <div class="container hero-content">
+                    <h1 id="detail-title" class="hidden">Anime Title</h1>
+                    <div class="badges hidden">
+                        <span id="detail-genre" class="badge genre-badge">Genre</span>
+                        <span id="detail-year" class="badge year-badge">Year</span>
+                        <span id="detail-rating" class="badge rating-badge">⭐ Rating</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="container details-section">
+            <div class="summary-box glass-card hidden">
+                <h3>Synopsis</h3>
+                <p id="detail-summary">Loading summary...</p>
+            </div>
+
+            <div class="characters-section hidden">
+                <h3>Main Characters</h3>
+                <div id="character-grid" class="character-grid">
+                    </div>
+            </div>
+
+            <div class="gallery-section hidden">
+                <h3>Image Gallery</h3>
+                <div id="gallery-grid" class="gallery-grid">
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="error-container" class="container" style="display: none; text-align: center; padding: 100px 0;">
+        <h2 style="font-family: 'Orbitron', sans-serif; color: var(--accent-neon);">Anime Not Found</h2>
+        <a href="index.html" class="btn-gradient" style="margin-top: 20px;">Return Home</a>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <h2>Anime Info <span>Hub</span></h2>
+            <p class="copyright">&copy; 2026 Anime Info Hub.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
